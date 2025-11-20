@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Comercio Digital</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f4f4;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      background: #4a90e2;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+    h1 {
+      margin: 0;
+    }
+
+    .contenedor {
+      max-width: 900px;
+      margin: 30px auto;
+      padding: 20px;
+    }
+
+    /* Tarjetas */
+    .categorias {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: white;
+      padding: 20px;
+      border-radius: 8px;
+      text-align: center;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      transition: 0.2s;
+    }
+
+    .card:hover {
+      transform: scale(1.05);
+    }
+
+    .card a {
+      text-decoration: none;
+      color: #4a90e2;
+      font-weight: bold;
+    }
+
+    footer {
+      text-align: center;
+      color: #555;
+      padding: 20px;
+      margin-top: 20px;
+    }
+  </style>
+
+</head>
+<body>
+
+  <header>
+    <h1>Comercio Digital</h1>
+    <p>Encuentra lo que necesitas de forma rápida y sencilla</p>
+  </header>
+
+  <div class="contenedor">
+
+    <h2>Categorías</h2>
+
+    <div class="categorias">
+
+      <div class="card">
+        <h3>Economía</h3>
+        <p>El país impulsa nuevos proyectos para fortalecer su crecimiento económico.</p>
+        <a href="economia.html">Ver más</a>
+      </div>
+
+      <div class="card">
+        <h3>Deportes</h3>
+        <p>El talento ecuatoriano sigue destacando en las principales competencias internacionales.</p>
+        <a href="deportes.html">Ver más</a>
+      </div>
+
+      <div class="card">
+        <h3>Teconología</h3>
+        <p>La innovación avanza en Ecuador con ideas frescas y soluciones digitales.</p>
+        <a href="tecnologia.html">Ver más</a>
+      </div>
+
+      <div class="card">
+        <h3>Clima</h3>
+        <p>Las variaciones climáticas marcan la rutina diaria en todas las regiones del país.</p>
+        <a href="clima.html">Ver más</a>
+      </div>
+
+      <div class="card">
+        <h3>Política</h3>
+        <p>Las decisiones gubernamentales generan debate y expectativa en la ciudadanía.</p>
+        <a href="politica.html">Ver más</a>
+      </div>
+
+    </div>
+  </div>
+
+  <footer>
+   Comercio Digital 3ero Técnico
+  </footer>
+
+</body>
+</html>
